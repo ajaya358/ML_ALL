@@ -1,0 +1,9 @@
+This folder should contain dog images:
+- dog1.jpg
+- dog2.jpg
+- dog3.jpg
+etc.
+
+Download dog images from:
+- Kaggle: https://www.kaggle.com/datasets/cats-vs-dogs
+- Or use your own dog photos

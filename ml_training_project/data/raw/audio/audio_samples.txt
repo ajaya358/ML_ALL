@@ -1,0 +1,12 @@
+This folder should contain audio files:
+- speech1.wav
+- speech2.wav
+- music.mp3
+etc.
+
+Audio file formats: .wav, .mp3, .flac
+Use for: Speech recognition, music classification, sound detection
+
+Download audio datasets from:
+- Mozilla Common Voice: https://commonvoice.mozilla.org/
+- FreeSound: https://freesound.org/

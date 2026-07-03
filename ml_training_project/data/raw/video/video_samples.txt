@@ -1,0 +1,12 @@
+This folder should contain video files:
+- video1.mp4
+- video2.avi
+- clip.mov
+etc.
+
+Video file formats: .mp4, .avi, .mov
+Use for: Action recognition, object tracking, scene detection
+
+Download video datasets from:
+- UCF101: Action recognition dataset
+- YouTube-8M: Video classification dataset

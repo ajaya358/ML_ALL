@@ -1,0 +1,19 @@
+EXCEL DATA FOLDER
+
+This folder should contain Excel files (.xlsx, .xls)
+
+Sample Excel files you can create:
+1. inventory_report.xlsx - Product inventory data
+2. employee_records.xlsx - Employee information
+3. financial_data.xlsx - Financial records
+
+How to add Excel data:
+- Export data from Excel and save here
+- Or convert CSV files to Excel format
+- Use pandas: pd.read_csv('file.csv').to_excel('file.xlsx')
+
+Example data structure for inventory_report.xlsx:
+| Product_ID | Product_Name | Stock | Price | Supplier |
+|-----------|-------------|-------|-------|----------|
+| P001      | Item1       | 100   | 500   | Supp1    |
+| P002      | Item2       | 50    | 1200  | Supp2    |

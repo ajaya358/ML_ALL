@@ -1,0 +1,3 @@
+product_id,product_name,category,price,quantity_sold,revenue,date
+101,Laptop,Electronics,45000,5.0,225000,2024-01-15
+102,Mouse,Electronics,500,50.0,25000,2024-01-16

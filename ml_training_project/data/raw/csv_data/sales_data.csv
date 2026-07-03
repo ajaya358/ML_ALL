@@ -1,0 +1,11 @@
+product_id,product_name,category,price,quantity_sold,revenue,date
+101,Laptop,Electronics,45000,5,225000,2024-01-15
+102,Mouse,Electronics,500,50,25000,2024-01-16
+103,Keyboard,Electronics,1500,30,45000,2024-01-17
+104,Monitor,Electronics,12000,15,180000,2024-01-18
+105,Headphones,Electronics,2000,25,50000,2024-01-19
+106,Desk Chair,Furniture,8000,10,80000,2024-01-20
+107,Desk,Furniture,15000,8,120000,2024-01-21
+108,Water Bottle,Home,300,100,30000,2024-01-22
+109,Notebook,Stationery,50,200,10000,2024-01-23
+110,Pen Set,Stationery,150,150,22500,2024-01-24

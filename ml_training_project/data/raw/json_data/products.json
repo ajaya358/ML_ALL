@@ -1,0 +1,54 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Smartphone",
+      "brand": "TechBrand",
+      "price": 25000,
+      "rating": 4.5,
+      "reviews": 1250,
+      "in_stock": true,
+      "category": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Tablet",
+      "brand": "TechBrand",
+      "price": 18000,
+      "rating": 4.2,
+      "reviews": 890,
+      "in_stock": true,
+      "category": "Electronics"
+    },
+    {
+      "id": 3,
+      "name": "Smartwatch",
+      "brand": "FitTech",
+      "price": 8000,
+      "rating": 4.7,
+      "reviews": 2100,
+      "in_stock": false,
+      "category": "Wearables"
+    },
+    {
+      "id": 4,
+      "name": "Wireless Earbuds",
+      "brand": "SoundMax",
+      "price": 3500,
+      "rating": 4.4,
+      "reviews": 1560,
+      "in_stock": true,
+      "category": "Audio"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "brand": "SoundMax",
+      "price": 5000,
+      "rating": 4.6,
+      "reviews": 980,
+      "in_stock": true,
+      "category": "Audio"
+    }
+  ]
+}

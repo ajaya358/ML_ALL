@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": "U001",
+    "login_time": "2024-01-15T09:30:00",
+    "pages_viewed": 15,
+    "time_spent_minutes": 45,
+    "items_clicked": 8,
+    "purchased": true
+  },
+  {
+    "user_id": "U002",
+    "login_time": "2024-01-15T10:15:00",
+    "pages_viewed": 5,
+    "time_spent_minutes": 12,
+    "items_clicked": 2,
+    "purchased": false
+  },
+  {
+    "user_id": "U003",
+    "login_time": "2024-01-15T11:00:00",
+    "pages_viewed": 22,
+    "time_spent_minutes": 60,
+    "items_clicked": 12,
+    "purchased": true
+  },
+  {
+    "user_id": "U004",
+    "login_time": "2024-01-15T14:20:00",
+    "pages_viewed": 8,
+    "time_spent_minutes": 20,
+    "items_clicked": 4,
+    "purchased": false
+  },
+  {
+    "user_id": "U005",
+    "login_time": "2024-01-15T16:45:00",
+    "pages_viewed": 18,
+    "time_spent_minutes": 55,
+    "items_clicked": 10,
+    "purchased": true
+  }
+]

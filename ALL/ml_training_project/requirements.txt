@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+openpyxl
+pypdf
+Pillow
+fpdf2
+yt-dlp
+joblib

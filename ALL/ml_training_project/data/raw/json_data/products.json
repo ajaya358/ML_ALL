@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"id": 1, "name": "Smartphone", "price": 25000, "in_stock": true},
+    {"id": 2, "name": "Tablet", "price": 18000, "in_stock": true},
+    {"id": 2, "name": "Tablet", "price": 18000, "in_stock": true},
+    {"id": 3, "name": "Smartwatch", "price": null, "in_stock": false},
+    {"id": 4, "name": "Earbuds", "price": 3500, "in_stock": true}
+  ]
+}
